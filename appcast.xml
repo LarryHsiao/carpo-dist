@@ -5,14 +5,14 @@
         <description>Carpo release feed</description>
         <language>en</language>
         <item>
-            <title>Version 1.3.6</title>
-            <pubDate>Sat, 12 Dec 2026 10:17:21 +0000</pubDate>
-            <enclosure url="https://github.com/LarryHsiao/carpo-dist/releases/download/v1.3.6/carpo-setup-1.3.6.exe" sparkle:dsaSignature="MD0CHGLyqfaBx3Wo1U4qWtPzDpz7QecMIDLz+OGhIrECHQCstW069nvTjJ5e4MpIarMxCddI4VdXz31NumaX" sparkle:version="1.3.6" sparkle:os="windows" length="12147272" type="application/octet-stream"/>
-        </item>
-        <item>
             <title>Version 1.3.7</title>
             <pubDate>Tue, 15 Dec 2026 23:48:07 +0000</pubDate>
             <enclosure url="https://github.com/LarryHsiao/carpo-dist/releases/download/v1.3.7/carpo.dmg" sparkle:edSignature="fN6vdtLf7SCamLkrTW61ZgBNBjnppScMyXid8d3eFzG5ffOELESM64ZigNNx2tAlDLPm16EXugmFdcX9rWaMBw==" sparkle:version="1.3.7" sparkle:os="macos" length="23483648" type="application/octet-stream"/>
+        </item>
+        <item>
+            <title>Version 1.3.7</title>
+            <pubDate>Tue, 15 Dec 2026 23:48:50 +0000</pubDate>
+            <enclosure url="https://github.com/LarryHsiao/carpo-dist/releases/download/v1.3.7/carpo-setup-1.3.7.exe" sparkle:dsaSignature="MD0CHBzt4vRAfMdmYFwt0YSUQH8Y9qEuNT6Na0hC5tACHQC2PzDwM7pF1SJ5POspJ9cw9tYKgNMcLV3tLYVE" sparkle:version="1.3.7" sparkle:os="windows" length="12147880" type="application/octet-stream"/>
         </item>
     </channel>
 </rss>
