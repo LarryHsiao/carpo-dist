@@ -11,8 +11,8 @@
         </item>
         <item>
             <title>Version 1.3.7</title>
-            <pubDate>Tue, 15 Dec 2026 23:48:50 +0000</pubDate>
-            <enclosure url="https://github.com/LarryHsiao/carpo-dist/releases/download/v1.3.7/carpo-setup-1.3.7.exe" sparkle:dsaSignature="MD0CHBzt4vRAfMdmYFwt0YSUQH8Y9qEuNT6Na0hC5tACHQC2PzDwM7pF1SJ5POspJ9cw9tYKgNMcLV3tLYVE" sparkle:version="1.3.7" sparkle:os="windows" length="12147880" type="application/octet-stream"/>
+            <pubDate>Wed, 16 Dec 2026 07:56:07 +0000</pubDate>
+            <enclosure url="https://github.com/LarryHsiao/carpo-dist/releases/download/v1.3.7/carpo-setup-1.3.7.exe" sparkle:dsaSignature="MD4CHQCJ/hH2GRWSHBo3Q++Il9cpwwX2sIwfqkXn3SWLAh0As81HhI1WRNAJKlB7hJRlXYHP+uSgYFA07g8OtQ==" sparkle:version="1.3.7" sparkle:os="windows" length="12146272" type="application/octet-stream"/>
         </item>
     </channel>
 </rss>
